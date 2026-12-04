@@ -2,10 +2,10 @@
 using namespace std;
 
 int main() {
+    freopen("day1.in", "r", stdin);
     unordered_map<int, int> freq;
 
     int next;
-    freopen("day1.in", "r", stdin);
 
     while (cin >> next) {
         ++freq[next];

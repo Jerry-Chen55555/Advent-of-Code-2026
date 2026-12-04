@@ -3,7 +3,6 @@ using namespace std;
 
 int main() {
     freopen("day2.in", "r", stdin);
-    // freopen("cow.out", "w", stdout);
 
     unordered_map<char, int> colors = {
         {'r', 0},
