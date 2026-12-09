@@ -30,11 +30,6 @@ int main() {
         ++colorFreq[c];
     }
 
-    for (const auto& [c, freq] : colorFreq) {
-        cout << c << ":" << freq << "\n";
-    }
-
-
     int dist = 0;
     int prev = 0;
     for (char c : sortOrder) {
