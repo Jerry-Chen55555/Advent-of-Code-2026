@@ -81,4 +81,6 @@ int main() {
             }
         }
     }
+
+    // used desmos to determine the formula from here
 }
